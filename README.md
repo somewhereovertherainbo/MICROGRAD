@@ -1,28 +1,7 @@
-# MICROGRAD
+# micrograd, rebuilt
 
-# BIGRAMS
+My walk-through of Andrej Karpathy's micrograd: a scalar Value class with reverse-mode automatic differentiation, a computation graph drawn with graphviz, and a small MLP (Neuron, Layer, MLP) trained by gradient descent.
 
-# Language Modeling Project
+On a four-example toy dataset with targets 1, −1, −1, 1, the loss falls from 5.73 to under 0.1 and the predictions end close to their targets (0.98, −0.99, −0.97, 0.97).
 
-This project utilizes code from Andrej Karpathy's GitHub repository on language modeling for neural networks. The codebase is primarily based on the work by Karpathy, and modifications have been made to suit specific requirements and experiments within this project.
-
-## Credits and Attribution
-
-The majority of the code used in this project is derived from the work of Andrej Karpathy and is available in his repository [MICROGRAD](https://github.com/karpathy/micrograd).
-
-- The `micrograd.ipynb` file is a modified version of the original from Andrej Karpathy's repository, adapted for experimentations in this project.
-- 
-## Modifications and Contributions
-
-Throughout this project, modifications and customizations have been made to the original code to cater to specific use cases and experiments. These changes include:
-
-- Customizations in the model architecture and hyperparameters.
-
-## Usage
-
-To utilize the code in this repository, please refer to the original repository by Andrej Karpathy for detailed explanations, licenses, and usage instructions.
-
-## License
-
-The original code by Andrej Karpathy is subject to its respective license. Please refer to the original repository for detailed information on licensing.
-
+Based on [karpathy/micrograd](https://github.com/karpathy/micrograd).
